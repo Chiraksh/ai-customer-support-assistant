@@ -314,6 +314,13 @@
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
+.welcome-avatar img{
+  width: 88%;
+  height: 88%;
+  object-fit: cover;
+  border-radius: 50%;
+  image-rendering: pixelated;
+}
 
 .chat-welcome h2 {
   margin: 0;

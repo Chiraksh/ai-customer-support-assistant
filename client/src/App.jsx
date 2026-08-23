@@ -143,7 +143,7 @@ function App() {
         <section className="chat-body">
           {messages.length === 0 && (
             <div className="chat-welcome">
-              <div className="welcome-avatar">AI</div>
+              <div className="welcome-avatar"><img src={pixelAgent} alt="AI support assistant" /></div>
 
               <h2>Hello, {name} 👋</h2>
 
